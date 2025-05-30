@@ -1,4 +1,4 @@
-#### Create/connect to a codespace through a web browser
+## Create/connect to a codespace through a web browser
 
 You can see a list of your running codespaces at https://github.com/codespaces (found in the left hamburger menu icon).
 
@@ -6,9 +6,9 @@ You can see a list of your running codespaces at https://github.com/codespaces (
 
 In the repository page (e.g. https://github.com/nyjc-computing/campus), click on the green icon **Code > Codespaces** dropdown, where you will see a button to create a new codespace, or connect to an existing one. If you already have one running, connecting to it will let you resume where you last left off. Try not to leave work hanging so you are able to delete codespaces when necessary; note that codespaces are also auto-deleted after a period of disuse.
 
-#### Create/connect to a codespace through VSCode
+## Create/connect to a codespace through VSCode
 
-In VSCode, the main entrypoint for container access is through the blue button in the bottom left (looks like "><"). You will first need to install the following extensions:
+In [VSCode](https://code.visualstudio.com/), the main entrypoint for container access is through the blue button in the bottom left (looks like "><"). You will first need to install the following extensions:
 
 - GitHub Codespaces (publisher: github.com)
 
