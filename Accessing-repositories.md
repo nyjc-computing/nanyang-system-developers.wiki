@@ -4,7 +4,7 @@ Codespace takes care of the configuration so that when the codespace is ready, y
 
 ## Accessing repositories directly on local system
 
-### Method 1: clone the repository onto your system (not recommended on Windows systems)
+### Clone the repository onto your system
 
 On Mac systems, you can clone the repository into a folder. This will create a copy of the repository files on your system. You will need to run `git pull` periodically to keep the branch up to date with GitHub.
 
@@ -14,7 +14,7 @@ On Mac systems, you can clone the repository into a folder. This will create a c
 
 Now you can click **Source Control > Open Folder** and select the newly cloned folder. From here, you have a few options:
 
-#### Set up a virtual environment
+### Method 1: Set up a virtual environment
 
 See [Virtual Environments](https://nyjc-computing.github.io/nanyang-system-developers/electives/virtual-environments.html) for details.
 
@@ -24,7 +24,7 @@ poetry install
 poetry shell
 ```
 
-#### Access the folder in a dev container
+### Method 2: Access the folder in a dev container (not recommended on Windows systems)
 
 If the repository has a dev container configuration file (usually in `.devcontainer/devcontainer.json`), a notification in the bottom right corner will ask you if you want to reopen the folder in a dev container. Click on it to open a new dev container, which will use the provided devcontainer config file.
 
