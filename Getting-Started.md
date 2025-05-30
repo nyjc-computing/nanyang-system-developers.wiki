@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Setting up your work environment
 
 Chances are, most of you will be doing your work on your PLD or laptop. Your environment setup matters because:
@@ -51,7 +49,7 @@ Recommended system requirements:
 
 Docker Desktop will need to be running for you to create, run, and connect to dev containers. You can keep it running in the background.
 
-##### Creating a dev container
+#### Creating a dev container
 
 To manage dev containers through VSCode, install the following extensions:
 
@@ -73,7 +71,7 @@ When ready, you will see the Remote Window button expand to include the text "De
 
 to close the container, click **Remote Window > Close Remote Connection** or **File > Close Remote Connection**.
 
-##### Connecting to a dev container
+#### Connecting to a dev container
 
 After you have created a dev container, it is saved on your laptop, and VSCode can connect to it again (if Docker Desktop is running in the background).
 
@@ -81,7 +79,7 @@ After you have created a dev container, it is saved on your laptop, and VSCode c
 2. Select the container you created previously.
 3. The container will open in a new VSCode window. If the container is not running, you may be prompted to start it.
 
-##### Accessing repositories in a dev container
+#### Accessing repositories in a dev container
 
 Codespaces automates a lot of the process for you, which is how you can open a Codespace and immediately see the repository files.
 
