@@ -32,7 +32,7 @@ If the repository has a dev container configuration file (usually in `.devcontai
 
 [^1]: See [Newline [Wikipedia]](https://en.wikipedia.org/wiki/Newline) or google "CRLF" for details. **tl;dr**: Windows uses `CRLF` for linebreaks, while Mac, Linux, and most other operating systems use `LF` only. Since the repository was cloned on a Windows system, `git` automatically converts linebreaks to `CRLF`. However, since the dev container is running Linux (Windows dev containers are only supported with Windows Server), it treats the `CR` as not being part of the linebreak, which causes all kinds of problems with scripts and files.
 
-## Accessing repositories in a dev container
+## Accessing repositories stored in a dev container
 
 If you just opened a newly created dev container, it will look quite empty, and the options for a remote host (your dev container is considered a remote host) look different compared to local host.
 
