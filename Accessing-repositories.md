@@ -42,7 +42,7 @@ But the steps are largely the same: you'll clone the repository into the dev con
 
 1. Click **Source Control > Clone Repository**.
 2. Paste the repository URL or select it under Clone from GitHub.
-3. When asked to choose a folder to clone, you are likely to see `/home/vscode/` as the starting directory. **Do not use this directory.**. Dev containers typically set up a separate workspace volume for your repository files; change the directory to `/workspaces/`. (You should see the option get autoselected as you type.)
+3. When asked to choose a folder to clone, you are likely to see `/home/vscode/` as the starting directory. **Do not use this directory.** Dev containers typically set up a separate workspace volume for your repository files; change the directory to `/workspaces/`. (You should see the option get autoselected as you type.)
 4. Click **Select as Repository Destination**. When the repository is cloned and ready, VSCode will prompt you to open the cloned repository. Click **Open** and it will bring you to the Explorer tab, inside the repository folder.
 
 To exit the repository view, click **File > Close Folder**.
