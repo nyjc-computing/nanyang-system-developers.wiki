@@ -28,10 +28,9 @@ After you have created a dev container, it is saved on your laptop, and VSCode c
 2. Select the container you created previously.
 3. The container will open in a new VSCode window. If the container is not running, you may be prompted to start it.
 
-## Accessing repositories in a dev container
+## Removing unused dev containers
 
-Codespaces automates a lot of the process for you, which is how you can open a Codespace and immediately see the repository files.
+As you create new containers, and those containers create new images, you may find that you have to remove old images and containers so that they do not take up space on your system.
 
-With a dev container, you'll need to do some of the work.
-
-[WORK IN PROGRESS]
+1. Open Docker Desktop > Containers.
+2. Click the red bin icon for any containers you wish to delete.
