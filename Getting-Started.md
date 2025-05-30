@@ -1,4 +1,4 @@
-## Setting up your work environment
+# Setting up your work environment
 
 Chances are, most of you will be doing your work on your PLD or laptop. Your environment setup matters because:
 
@@ -7,11 +7,11 @@ Chances are, most of you will be doing your work on your PLD or laptop. Your env
 
 These are not new problems; developers have already developed solutions to these issues. For dependency management, we use dependency files and [virtual environments](https://nyjc-computing.github.io/nanyang-system-developers/electives/virtual-environments.html). For managing Python versions and other non-Python packages, we use [dev containers](https://nyjc-computing.github.io/nanyang-system-developers/electives/containers-deployments.html). Read the training materials to understand how they work; this guide is solely focused on how to set things up.
 
-### PLD/low-end laptop
+## PLD/low-end laptop
 
 If your laptop doesn't have high specs and not very much storage, you should use [Github Codespaces](https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces). These are cloud-hosted devcontainers, running on Github's servers, which you can connect to through VSCode or your web browser. The code and packages are hosted by Codespaces and do not take up space on your laptop.
 
-### Desktop/high-end laptop
+## Desktop/high-end laptop
 
 You can still use Codespaces on a higher-end system if you choose. If you find that you are reaching/exceeding the quota for Codespaces, you have one more option: running the dev container directly on your laptop instead of in Codespaces.
 
@@ -25,39 +25,3 @@ Recommended system requirements:
 - 512GB solid state disk
 
 Docker Desktop will need to be running for you to create, run, and connect to dev containers. You can keep it running in the background.
-
-#### Creating a dev container
-
-To manage dev containers through VSCode, install the following extensions:
-
-- Container Tools (publisher: microsoft.com)
-- Dev Containers (publisher: microsoft.com)
-
-1. To create a new dev container, click **Remote Window > New Dev Container**. For Python 3, I recommend "Python 3" by Github devcontainers.
-2. Click Additional Options, select **3.11-bookworm** (for Windows/Linux systems), or **3.11-bullseye** (for Macbook on M-series CPU). This will install Python 3.11 for the dev container.
-3. Under Select Features, search for and enable the following:
-   - Poetry (via pipx), in devcontainers-extra
-
-   Click OK.
-4. If prompted, trust the Github owner/organizations. Since anybody with an account can publish features or container images, be careful with what you install. Generally, container images and features published by Microsoft and Github are safe to use.
-5. If prompted to include optional files/directories, do not select any. Click OK.
-
-Docker will now build your dev container, and you can click the bottom-right notification to see its progress. It will download ("pull") the container image from Github, run the commands to install the requested features, and prepare it for use.
-
-When ready, you will see the Remote Window button expand to include the text "Dev Container: Python 3 @ desktop-linux" (or a similar descriptor). Congratulations, you are now running in a dev container!
-
-to close the container, click **Remote Window > Close Remote Connection** or **File > Close Remote Connection**.
-
-#### Connecting to a dev container
-
-After you have created a dev container, it is saved on your laptop, and VSCode can connect to it again (if Docker Desktop is running in the background).
-
-1. Click **Remote Window > Attach to Running Container...**.
-2. Select the container you created previously.
-3. The container will open in a new VSCode window. If the container is not running, you may be prompted to start it.
-
-#### Accessing repositories in a dev container
-
-Codespaces automates a lot of the process for you, which is how you can open a Codespace and immediately see the repository files.
-
-With a dev container, you'll need to do some of the work.
