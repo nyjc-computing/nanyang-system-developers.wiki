@@ -4,6 +4,7 @@ This page differs from the [main page](https://nyjc-computing.github.io/nanyang-
 
 - the main page contains training material you will need while working on NYSD projects, while ...
 - this wiki contains information you need to set up your working environment, understand our work processes, ...
+- this wiki is private, accessible only to members of this organisation, while the GitHub Page is public.
 
 # Table of Contents
 
